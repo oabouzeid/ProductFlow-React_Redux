@@ -1,0 +1,30 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Essence Mascara Lash Princess",
+      "price": "1532"
+    },
+    {
+      "id": "2",
+      "name": "Eyeshadow Palette with Mirror",
+      "price": 19.99
+    },
+    {
+      "id": "3",
+      "name": "Powder Canister",
+      "price": 14.99
+    },
+    {
+      "id": "4",
+      "name": "Red Lipstick",
+      "price": "300"
+    },
+    {
+      "name": "TV",
+      "price": "600",
+      "id": "KOUvotBmprw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
